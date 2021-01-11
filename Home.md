@@ -14,6 +14,7 @@
 
 ## app
 - swagger
+- waitressをuWSGIへ変更
 
 ---
 
