@@ -13,18 +13,17 @@
 ---
 
 ## app
+- swagger
 
 ---
 
 ## db
-
 - Dev用はsqlite3、Prod用はMySQLにする
 
 ---
 
 ## Infra
-
-- docker compose
+- docker-compose
 - dbをvolumeにする
 - AWSでサービス起動
 - Elastic IP
