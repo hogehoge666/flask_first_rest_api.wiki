@@ -19,13 +19,12 @@
 ---
 
 ## db
-- Dev用はsqlite3、Prod用はMySQLにする
+- mongo
+- memcached
 
 ---
 
 ## Infra
-- docker-compose
-- dbをvolumeにする
 - AWSでサービス起動
 - Elastic IP
 - ドメイン名とマップ
