@@ -6,8 +6,6 @@
 ---
 
 ## proxy
-- https
-- 認証
 - proxy、cache関連ヘッダの見直し
 
 ---
