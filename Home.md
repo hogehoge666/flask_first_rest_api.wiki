@@ -6,7 +6,7 @@
 ---
 
 ## proxy
-- proxy、cache関連ヘッダの見直し
+- cache関連ヘッダの見直し
 
 ---
 
